@@ -28,7 +28,6 @@ app.post("/send-message", async (req, res) => {
         type: "template",
         template: { name: "hello_world", language: { code: "en_US" } },
       },
-
       {
         headers: {
           Authorization: `Bearer ${TOKEN}`,
